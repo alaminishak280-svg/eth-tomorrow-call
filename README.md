@@ -12,6 +12,10 @@ Entry for the [make.fun bounty "ETH Tomorrow: Sharpest Price Call Wins $3"](http
 
 The call: ETH bounces to $1,450 tomorrow. The Dec 4–5 crash was a liquidation cascade (a record $3.76B of positions wiped out), not a slow repricing, so with forced sellers flushed and funding reset, the path of least resistance is a short-covering snap-back. Invalidated by a close below $1,243, the Dec 5 low.
 
+## Why this call
+
+The Dec 4–5 crash was a liquidation cascade, not a slow repricing: a record ~$3.76B of positions was wiped out in a single day, which means the selling was forced, not chosen. Forced sellers are now flushed, funding has reset, and $1,300 held into the close — so the path of least resistance is a short-covering snap-back toward $1,450. The call is wrong if ETH closes below $1,243, today's low: that would mean real spot selling, not leverage, is driving the fall.
+
 ## Run
 
 ```sh
