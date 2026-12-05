@@ -8,13 +8,10 @@ Deterministic, standard library only, no network, no model calls.
 import os
 
 ENTRY = (
-    "ETH bounces to $1,450 tomorrow. Today's 17% crash to $1,243 was a "
-    "liquidation cascade, a record $3.76B of positions wiped out on Dec 4, "
-    "not a slow repricing: forced sellers are now flushed, funding has "
-    "reset, and $1,300 held into the close, so the path of least resistance "
-    "is a short-covering snap-back toward $1,450. Wrong if ETH closes below "
-    "$1,243, today's low: that would mean real spot selling, not leverage, "
-    "is driving the fall."
+    "ETH closes Dec 6 at $1,396: from $1,367, the $1,491 to $1,242 drop "
+    "flushed a record $3.76B and reset funding, and a 61.8% retrace lands "
+    "at 1,242 + 0.618 x 249 = 1,396. Wrong below $1,300 — that would mean "
+    "real spot selling, not leverage, is driving the fall."
 )
 
 
@@ -22,7 +19,7 @@ def main():
     output_path = "/output/entry.txt"
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+        f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":

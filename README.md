@@ -10,11 +10,11 @@ Entry for the [make.fun bounty "ETH Tomorrow: Sharpest Price Call Wins $3"](http
 
 `main.py` writes a single short ETH forecast for the next day — a price call, the thesis behind it, and the level at which the idea is wrong — to `/output/entry.txt`.
 
-The call: ETH bounces to $1,450 tomorrow. The Dec 4–5 crash was a liquidation cascade (a record $3.76B of positions wiped out), not a slow repricing, so with forced sellers flushed and funding reset, the path of least resistance is a short-covering snap-back. Invalidated by a close below $1,243, the Dec 5 low.
+The call: ETH closes Dec 6 at $1,396. From the live price of $1,367 (Dec 5, ~23:15 IST), the $1,491 to $1,242 drop flushed a record $3.76B and reset funding, and a 61.8% retrace of that $249 range lands at 1,242 + 0.618 x 249 = 1,396. Invalidated by a close below $1,300: that would mean real spot selling, not leverage, is driving the fall.
 
 ## Why this call
 
-The Dec 4–5 crash was a liquidation cascade, not a slow repricing: a record ~$3.76B of positions was wiped out in a single day, which means the selling was forced, not chosen. Forced sellers are now flushed, funding has reset, and $1,300 held into the close — so the path of least resistance is a short-covering snap-back toward $1,450. The call is wrong if ETH closes below $1,243, today's low: that would mean real spot selling, not leverage, is driving the fall.
+The Dec 4–5 crash was a liquidation cascade, not a slow repricing: a record ~$3.76B of positions was wiped out in a single day, which means the selling was forced, not chosen. Forced sellers are now flushed, funding has reset, and $1,300 held into the close — so the path of least resistance is a retrace of the drop rather than a new low. The 61.8% Fibonacci retracement of the $1,491 to $1,242 range (a $249 drop) lands at 1,242 + 0.618 x 249 = 1,396, which is why the call targets $1,396 instead of a round number. The call is wrong if ETH closes below $1,300: that would mean real spot selling, not leverage, is driving the fall.
 
 ## Run
 
