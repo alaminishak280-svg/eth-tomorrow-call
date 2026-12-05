@@ -10,7 +10,9 @@ Entry for the [make.fun bounty "ETH Tomorrow: Sharpest Price Call Wins $3"](http
 
 `main.py` writes a single short ETH forecast for the next day — a price call, the thesis behind it, and the level at which the idea is wrong — to `/output/entry.txt`.
 
-The call: ETH closes Dec 6 at $1,396. From the live price of $1,367 (Dec 5, ~23:15 IST), the $1,491 to $1,242 drop flushed a record $3.76B and reset funding, and a 61.8% retrace of that $249 range lands at 1,242 + 0.618 x 249 = 1,396. Invalidated by a close below $1,300: that would mean real spot selling, not leverage, is driving the fall.
+The call, verbatim:
+
+> ETH closes Dec 6 at $1,396: from $1,367, the $1,491 to $1,242 drop flushed a record $3.76B and reset funding, and a 61.8% retrace lands at 1,242 + 0.618 x 249 = 1,396. Wrong below $1,300 — that would mean real spot selling, not leverage, is driving the fall.
 
 ## Why this call
 
